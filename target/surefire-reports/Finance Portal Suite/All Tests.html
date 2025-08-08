@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Finance Portal Test Report</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      background: #f8f9fa;
+    }
+
+    .summary-card {
+      min-width: 180px;
+      margin-bottom: 1rem;
+    }
+
+    .table-responsive {
+      margin-top: 2rem;
+    }
+
+    .badge-status {
+      font-size: 1em;
+    }
+
+    .navbar-brand {
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    @media (max-width: 767.98px) {
+      .summary-row {
+        flex-direction: column;
+      }
+
+      .summary-card {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary mb-4">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">Finance Portal Test Report</a>
+    </div>
+  </nav>
+
+  <div class="container">
+    <!-- Summary Cards -->
+    <div class="row summary-row g-3 mb-4 justify-content-center">
+      <div class="col-md-3 col-6">
+        <div class="card summary-card border-primary text-center">
+          <div class="card-body">
+            <h6 class="card-title">Total Tests</h6>
+            <span class="badge bg-primary" style="font-size:1.5em;">22</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3 col-6">
+        <div class="card summary-card border-success text-center">
+          <div class="card-body">
+            <h6 class="card-title">Passed</h6>
+            <span class="badge bg-success" style="font-size:1.5em;">22</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3 col-6">
+        <div class="card summary-card border-danger text-center">
+          <div class="card-body">
+            <h6 class="card-title">Failed</h6>
+            <span class="badge bg-danger" style="font-size:1.5em;">0</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3 col-6">
+        <div class="card summary-card border-warning text-center">
+          <div class="card-body">
+            <h6 class="card-title">Skipped</h6>
+            <span class="badge bg-warning text-dark" style="font-size:1.5em;">0</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Test Results Table -->
+    <div class="table-responsive">
+      <table class="table table-bordered table-hover align-middle bg-white">
+        <thead class="table-light">
+          <tr>
+            <th scope="col">#</th>
+            <th scope="col">Test Method Name</th>
+            <th scope="col">Description</th>
+            <th scope="col">Test Class</th>
+            <th scope="col">Status</th>
+            <th scope="col">Time (s)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Dummy/test data rows -->
+          <tr>
+            <th scope="row">1</th>
+            <td>testValidLogin</td>
+            <td>TC001: Valid Login</td>
+            <td>tests.LoginTest</td>
+            <td><span class="badge bg-success badge-status">Passed</span></td>
+            <td>4</td>
+          </tr>
+          <tr>
+            <th scope="row">2</th>
+            <td>testInvalidLogin</td>
+            <td>TC002: Invalid Login (wrong password)</td>
+            <td>tests.LoginTest</td>
+            <td><span class="badge bg-success badge-status">Passed</span></td>
+            <td>6</td>
+          </tr>
+          <tr>
+            <th scope="row">3</th>
+            <td>testAddNewExpense</td>
+            <td>TC008: Add new expense</td>
+            <td>tests.AddExpenseTest</td>
+            <td><span class="badge bg-success badge-status">Passed</span></td>
+            <td>10</td>
+          </tr>
+          <tr>
+            <th scope="row">4</th>
+            <td>testAddInvalidExpense</td>
+            <td>TC009: Add invalid expense (empty fields)</td>
+            <td>tests.AddExpenseTest</td>
+            <td><span class="badge bg-success badge-status">Passed</span></td>
+            <td>5</td>
+          </tr>
+          <tr>
+            <th scope="row">5</th>
+            <td>testDeleteExpense</td>
+            <td>TC010: Delete expense</td>
+            <td>tests.DeleteExpenseTest</td>
+            <td><span class="badge bg-success badge-status">Passed</span></td>
+            <td>6</td>
+          </tr>
+          <tr>
+            <th scope="row">6</th>
+            <td>testAddNewBill</td>
+            <td>TC014: Add new bill</td>
+            <td>tests.BillsTest</td>
+            <td><span class="badge bg-success badge-status">Passed</span></td>
+            <td>7</td>
+          </tr>
+          <tr>
+            <th scope="row">7</th>
+            <td>testAddBillWithInvalidData</td>
+            <td>TC021: Add bill with invalid data</td>
+            <td>tests.BillsTest</td>
+            <td><span class="badge bg-success badge-status">Passed</span></td>
+            <td>26</td>
+          </tr>
+          <tr>
+            <th scope="row">8</th>
+            <td>testAddNewBudget</td>
+            <td>TC011: Add new budget</td>
+            <td>tests.BudgetValidationTest</td>
+            <td><span class="badge bg-success badge-status">Passed</span></td>
+            <td>7</td>
+          </tr>
+          <tr>
+            <th scope="row">9</th>
+            <td>testAddInvalidBudget</td>
+            <td>TC012: Add invalid budget (empty fields)</td>
+            <td>tests.BudgetValidationTest</td>
+            <td><span class="badge bg-success badge-status">Passed</span></td>
+            <td>4</td>
+          </tr>
+          <tr>
+            <th scope="row">10</th>
+            <td>testAccessDashboardAfterLogin</td>
+            <td>TC006: Access dashboard after login</td>
+            <td>tests.DashboardTest</td>
+            <td><span class="badge bg-success badge-status">Passed</span></td>
+            <td>3</td>
+          </tr>
+          <!-- Add more rows as needed -->
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

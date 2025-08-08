@@ -1,0 +1,750 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="22" passed="22" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[🔷 STARTING TEST: testEmptyLoginFields]]>
+    </line>
+    <line>
+      <![CDATA[Navigated to login page]]>
+    </line>
+    <line>
+      <![CDATA[Clicked login button with empty fields]]>
+    </line>
+    <line>
+      <![CDATA[Waited for 1 second]]>
+    </line>
+    <line>
+      <![CDATA[Assertion passed: Validation message displayed for empty fields]]>
+    </line>
+    <line>
+      <![CDATA[🔶 FINISHED TEST: testEmptyLoginFields]]>
+    </line>
+    <line>
+      <![CDATA[🔷 STARTING TEST: testInvalidLogin]]>
+    </line>
+    <line>
+      <![CDATA[Navigated to login page]]>
+    </line>
+    <line>
+      <![CDATA[Entered email]]>
+    </line>
+    <line>
+      <![CDATA[Entered wrong password]]>
+    </line>
+    <line>
+      <![CDATA[Clicked login button]]>
+    </line>
+    <line>
+      <![CDATA[Waited for 3 seconds]]>
+    </line>
+    <line>
+      <![CDATA[Assertion passed: Stayed on login page for invalid credentials]]>
+    </line>
+    <line>
+      <![CDATA[🔶 FINISHED TEST: testInvalidLogin]]>
+    </line>
+    <line>
+      <![CDATA[🔷 STARTING TEST: testServerSideInvalidLogin]]>
+    </line>
+    <line>
+      <![CDATA[Navigated to login page]]>
+    </line>
+    <line>
+      <![CDATA[Entered email]]>
+    </line>
+    <line>
+      <![CDATA[Entered wrong password]]>
+    </line>
+    <line>
+      <![CDATA[Clicked login button]]>
+    </line>
+    <line>
+      <![CDATA[Waited for 5 seconds]]>
+    </line>
+    <line>
+      <![CDATA[Assertion passed: Server rejected invalid credentials]]>
+    </line>
+    <line>
+      <![CDATA[🔶 FINISHED TEST: testServerSideInvalidLogin]]>
+    </line>
+    <line>
+      <![CDATA[🔷 STARTING TEST: testValidLogin]]>
+    </line>
+    <line>
+      <![CDATA[Navigated to login page]]>
+    </line>
+    <line>
+      <![CDATA[Entered email]]>
+    </line>
+    <line>
+      <![CDATA[Entered password]]>
+    </line>
+    <line>
+      <![CDATA[Clicked login button]]>
+    </line>
+    <line>
+      <![CDATA[Assertion passed: Dashboard header displayed]]>
+    </line>
+    <line>
+      <![CDATA[🔶 FINISHED TEST: testValidLogin]]>
+    </line>
+    <line>
+      <![CDATA[🔷 STARTING TEST: testAccessDashboardAfterLogin]]>
+    </line>
+    <line>
+      <![CDATA[Entered email]]>
+    </line>
+    <line>
+      <![CDATA[Entered password]]>
+    </line>
+    <line>
+      <![CDATA[Clicked login button]]>
+    </line>
+    <line>
+      <![CDATA[Assertion passed: Dashboard header displayed]]>
+    </line>
+    <line>
+      <![CDATA[🔶 FINISHED TEST: testAccessDashboardAfterLogin]]>
+    </line>
+    <line>
+      <![CDATA[🔷 STARTING TEST: testVerifyDashboardWidgetsLoaded]]>
+    </line>
+    <line>
+      <![CDATA[Entered email]]>
+    </line>
+    <line>
+      <![CDATA[Entered password]]>
+    </line>
+    <line>
+      <![CDATA[Clicked login button]]>
+    </line>
+    <line>
+      <![CDATA[Assertion passed: Dashboard loaded after login]]>
+    </line>
+    <line>
+      <![CDATA[Assertion passed: Dashboard contains navigation links]]>
+    </line>
+    <line>
+      <![CDATA[🔶 FINISHED TEST: testVerifyDashboardWidgetsLoaded]]>
+    </line>
+    <line>
+      <![CDATA[🔷 STARTING TEST: testAddInvalidExpense]]>
+    </line>
+    <line>
+      <![CDATA[Navigated to login page]]>
+    </line>
+    <line>
+      <![CDATA[Entered email]]>
+    </line>
+    <line>
+      <![CDATA[Entered password]]>
+    </line>
+    <line>
+      <![CDATA[Clicked login button]]>
+    </line>
+    <line>
+      <![CDATA[Navigated to Expenses page]]>
+    </line>
+    <line>
+      <![CDATA[Clicked Add Expense button]]>
+    </line>
+    <line>
+      <![CDATA[Waited for Add Expense modal]]>
+    </line>
+    <line>
+      <![CDATA[Clicked Save Expense button with empty fields]]>
+    </line>
+    <line>
+      <![CDATA[Assertion passed: Stayed on page after invalid submission]]>
+    </line>
+    <line>
+      <![CDATA[🔶 FINISHED TEST: testAddInvalidExpense]]>
+    </line>
+    <line>
+      <![CDATA[🔷 STARTING TEST: testAddNewExpense]]>
+    </line>
+    <line>
+      <![CDATA[Navigated to login page]]>
+    </line>
+    <line>
+      <![CDATA[Entered email]]>
+    </line>
+    <line>
+      <![CDATA[Entered password]]>
+    </line>
+    <line>
+      <![CDATA[Clicked login button]]>
+    </line>
+    <line>
+      <![CDATA[Navigated to Expenses page]]>
+    </line>
+    <line>
+      <![CDATA[Clicked Add Expense button]]>
+    </line>
+    <line>
+      <![CDATA[Assertion passed: Expenses header displayed]]>
+    </line>
+    <line>
+      <![CDATA[Closed Add Expense modal if open]]>
+    </line>
+    <line>
+      <![CDATA[Clicked Add Expense button again]]>
+    </line>
+    <line>
+      <![CDATA[Waited for Add Expense modal]]>
+    </line>
+    <line>
+      <![CDATA[Entered expense details]]>
+    </line>
+    <line>
+      <![CDATA[Clicked Save Expense button]]>
+    </line>
+    <line>
+      <![CDATA[Fetched last expense description and amount]]>
+    </line>
+    <line>
+      <![CDATA[Assertion passed: Expense description and amount match]]>
+    </line>
+    <line>
+      <![CDATA[🔶 FINISHED TEST: testAddNewExpense]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2025-07-18T08:00:48 IST" name="Finance Portal Suite" finished-at="2025-07-18T08:05:04 IST" duration-ms="256315">
+    <groups>
+      <group name="navigation">
+        <method signature="NavigationTest.test404PageNotFound()[pri:0, instance:tests.NavigationTest@351d00c0]" name="test404PageNotFound" class="tests.NavigationTest"/>
+        <method signature="NavigationTest.testNavigationBarLinks()[pri:0, instance:tests.NavigationTest@351d00c0]" name="testNavigationBarLinks" class="tests.NavigationTest"/>
+      </group> <!-- navigation -->
+      <group name="logout">
+        <method signature="LogoutTest.testLogout()[pri:0, instance:tests.LogoutTest@49e53c76]" name="testLogout" class="tests.LogoutTest"/>
+      </group> <!-- logout -->
+      <group name="registration">
+        <method signature="RegistrationTest.testRegistrationWithInvalidData()[pri:0, instance:tests.RegistrationTest@2a3b5b47]" name="testRegistrationWithInvalidData" class="tests.RegistrationTest"/>
+        <method signature="RegistrationTest.testValidRegistration()[pri:0, instance:tests.RegistrationTest@2a3b5b47]" name="testValidRegistration" class="tests.RegistrationTest"/>
+      </group> <!-- registration -->
+      <group name="bills">
+        <method signature="BillsTest.testAddBillWithInvalidData()[pri:0, instance:tests.BillsTest@3c19aaa5]" name="testAddBillWithInvalidData" class="tests.BillsTest"/>
+        <method signature="BillsTest.testAddNewBill()[pri:0, instance:tests.BillsTest@3c19aaa5]" name="testAddNewBill" class="tests.BillsTest"/>
+      </group> <!-- bills -->
+      <group name="login">
+        <method signature="LoginTest.testEmptyLoginFields()[pri:0, instance:tests.LoginTest@52bf72b5]" name="testEmptyLoginFields" class="tests.LoginTest"/>
+        <method signature="LoginTest.testInvalidLogin()[pri:0, instance:tests.LoginTest@52bf72b5]" name="testInvalidLogin" class="tests.LoginTest"/>
+        <method signature="LoginTest.testServerSideInvalidLogin()[pri:0, instance:tests.LoginTest@52bf72b5]" name="testServerSideInvalidLogin" class="tests.LoginTest"/>
+        <method signature="LoginTest.testValidLogin()[pri:0, instance:tests.LoginTest@52bf72b5]" name="testValidLogin" class="tests.LoginTest"/>
+      </group> <!-- login -->
+      <group name="investments">
+        <method signature="InvestmentsTest.testAddInvestmentWithInvalidData()[pri:0, instance:tests.InvestmentsTest@38d8f54a]" name="testAddInvestmentWithInvalidData" class="tests.InvestmentsTest"/>
+        <method signature="InvestmentsTest.testAddNewInvestment()[pri:0, instance:tests.InvestmentsTest@38d8f54a]" name="testAddNewInvestment" class="tests.InvestmentsTest"/>
+        <method signature="InvestmentsTest.testViewPortfolioSummary()[pri:0, instance:tests.InvestmentsTest@38d8f54a]" name="testViewPortfolioSummary" class="tests.InvestmentsTest"/>
+      </group> <!-- investments -->
+      <group name="expense">
+        <method signature="AddExpenseTest.testAddInvalidExpense()[pri:0, instance:tests.AddExpenseTest@f6efaab]" name="testAddInvalidExpense" class="tests.AddExpenseTest"/>
+        <method signature="AddExpenseTest.testAddNewExpense()[pri:0, instance:tests.AddExpenseTest@f6efaab]" name="testAddNewExpense" class="tests.AddExpenseTest"/>
+        <method signature="DeleteExpenseTest.testDeleteExpense()[pri:0, instance:tests.DeleteExpenseTest@409bf450]" name="testDeleteExpense" class="tests.DeleteExpenseTest"/>
+      </group> <!-- expense -->
+      <group name="dashboard">
+        <method signature="DashboardTest.testAccessDashboardAfterLogin()[pri:0, instance:tests.DashboardTest@74f0ea28]" name="testAccessDashboardAfterLogin" class="tests.DashboardTest"/>
+        <method signature="DashboardTest.testVerifyDashboardWidgetsLoaded()[pri:0, instance:tests.DashboardTest@74f0ea28]" name="testVerifyDashboardWidgetsLoaded" class="tests.DashboardTest"/>
+      </group> <!-- dashboard -->
+      <group name="budget">
+        <method signature="BudgetValidationTest.testAddInvalidBudget()[pri:0, instance:tests.BudgetValidationTest@3349e9bb]" name="testAddInvalidBudget" class="tests.BudgetValidationTest"/>
+        <method signature="BudgetValidationTest.testAddNewBudget()[pri:0, instance:tests.BudgetValidationTest@3349e9bb]" name="testAddNewBudget" class="tests.BudgetValidationTest"/>
+      </group> <!-- budget -->
+    </groups>
+    <test started-at="2025-07-18T08:00:48 IST" name="All Tests" finished-at="2025-07-18T08:05:04 IST" duration-ms="256315">
+      <class name="tests.LoginTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.LoginTest@52bf72b5]" started-at="2025-07-18T08:00:48 IST" name="setUp" finished-at="2025-07-18T08:00:55 IST" duration-ms="7698" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testEmptyLoginFields()[pri:0, instance:tests.LoginTest@52bf72b5]" started-at="2025-07-18T08:00:55 IST" name="testEmptyLoginFields" description="TC003: Empty credentials" finished-at="2025-07-18T08:00:58 IST" duration-ms="2271" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[🔷 STARTING TEST: testEmptyLoginFields]]>
+            </line>
+            <line>
+              <![CDATA[Navigated to login page]]>
+            </line>
+            <line>
+              <![CDATA[Clicked login button with empty fields]]>
+            </line>
+            <line>
+              <![CDATA[Waited for 1 second]]>
+            </line>
+            <line>
+              <![CDATA[Assertion passed: Validation message displayed for empty fields]]>
+            </line>
+            <line>
+              <![CDATA[🔶 FINISHED TEST: testEmptyLoginFields]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- testEmptyLoginFields -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@52bf72b5]" started-at="2025-07-18T08:00:58 IST" name="tearDown" finished-at="2025-07-18T08:00:59 IST" duration-ms="994" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.LoginTest@52bf72b5]" started-at="2025-07-18T08:00:59 IST" name="setUp" finished-at="2025-07-18T08:01:03 IST" duration-ms="3891" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testInvalidLogin()[pri:0, instance:tests.LoginTest@52bf72b5]" started-at="2025-07-18T08:01:03 IST" name="testInvalidLogin" description="TC002: Invalid Login (wrong password)" finished-at="2025-07-18T08:01:09 IST" duration-ms="6927" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[🔷 STARTING TEST: testInvalidLogin]]>
+            </line>
+            <line>
+              <![CDATA[Navigated to login page]]>
+            </line>
+            <line>
+              <![CDATA[Entered email]]>
+            </line>
+            <line>
+              <![CDATA[Entered wrong password]]>
+            </line>
+            <line>
+              <![CDATA[Clicked login button]]>
+            </line>
+            <line>
+              <![CDATA[Waited for 3 seconds]]>
+            </line>
+            <line>
+              <![CDATA[Assertion passed: Stayed on login page for invalid credentials]]>
+            </line>
+            <line>
+              <![CDATA[🔶 FINISHED TEST: testInvalidLogin]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- testInvalidLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@52bf72b5]" started-at="2025-07-18T08:01:09 IST" name="tearDown" finished-at="2025-07-18T08:01:10 IST" duration-ms="564" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.LoginTest@52bf72b5]" started-at="2025-07-18T08:01:10 IST" name="setUp" finished-at="2025-07-18T08:01:14 IST" duration-ms="3858" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testServerSideInvalidLogin()[pri:0, instance:tests.LoginTest@52bf72b5]" started-at="2025-07-18T08:01:14 IST" name="testServerSideInvalidLogin" description="TC004: Server-side invalid login test" finished-at="2025-07-18T08:01:21 IST" duration-ms="7496" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[🔷 STARTING TEST: testServerSideInvalidLogin]]>
+            </line>
+            <line>
+              <![CDATA[Navigated to login page]]>
+            </line>
+            <line>
+              <![CDATA[Entered email]]>
+            </line>
+            <line>
+              <![CDATA[Entered wrong password]]>
+            </line>
+            <line>
+              <![CDATA[Clicked login button]]>
+            </line>
+            <line>
+              <![CDATA[Waited for 5 seconds]]>
+            </line>
+            <line>
+              <![CDATA[Assertion passed: Server rejected invalid credentials]]>
+            </line>
+            <line>
+              <![CDATA[🔶 FINISHED TEST: testServerSideInvalidLogin]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- testServerSideInvalidLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@52bf72b5]" started-at="2025-07-18T08:01:21 IST" name="tearDown" finished-at="2025-07-18T08:01:22 IST" duration-ms="558" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.LoginTest@52bf72b5]" started-at="2025-07-18T08:01:22 IST" name="setUp" finished-at="2025-07-18T08:01:25 IST" duration-ms="3469" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testValidLogin()[pri:0, instance:tests.LoginTest@52bf72b5]" started-at="2025-07-18T08:01:25 IST" name="testValidLogin" description="TC001: Valid Login" finished-at="2025-07-18T08:01:29 IST" duration-ms="3222" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[🔷 STARTING TEST: testValidLogin]]>
+            </line>
+            <line>
+              <![CDATA[Navigated to login page]]>
+            </line>
+            <line>
+              <![CDATA[Entered email]]>
+            </line>
+            <line>
+              <![CDATA[Entered password]]>
+            </line>
+            <line>
+              <![CDATA[Clicked login button]]>
+            </line>
+            <line>
+              <![CDATA[Assertion passed: Dashboard header displayed]]>
+            </line>
+            <line>
+              <![CDATA[🔶 FINISHED TEST: testValidLogin]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- testValidLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@52bf72b5]" started-at="2025-07-18T08:01:29 IST" name="tearDown" finished-at="2025-07-18T08:01:29 IST" duration-ms="542" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.LoginTest -->
+      <class name="tests.InvestmentsTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.InvestmentsTest@38d8f54a]" started-at="2025-07-18T08:03:16 IST" name="setUp" finished-at="2025-07-18T08:03:19 IST" duration-ms="2858" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testAddInvestmentWithInvalidData()[pri:0, instance:tests.InvestmentsTest@38d8f54a]" started-at="2025-07-18T08:03:19 IST" name="testAddInvestmentWithInvalidData" description="TC023: Add investment with invalid data" finished-at="2025-07-18T08:03:43 IST" duration-ms="24828" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAddInvestmentWithInvalidData -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.InvestmentsTest@38d8f54a]" started-at="2025-07-18T08:03:43 IST" name="tearDown" finished-at="2025-07-18T08:03:44 IST" duration-ms="838" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.InvestmentsTest@38d8f54a]" started-at="2025-07-18T08:03:44 IST" name="setUp" finished-at="2025-07-18T08:03:46 IST" duration-ms="2114" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testAddNewInvestment()[pri:0, instance:tests.InvestmentsTest@38d8f54a]" started-at="2025-07-18T08:03:46 IST" name="testAddNewInvestment" description="TC017: Add new investment" finished-at="2025-07-18T08:03:54 IST" duration-ms="7773" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAddNewInvestment -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.InvestmentsTest@38d8f54a]" started-at="2025-07-18T08:03:54 IST" name="tearDown" finished-at="2025-07-18T08:03:55 IST" duration-ms="613" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.InvestmentsTest@38d8f54a]" started-at="2025-07-18T08:03:55 IST" name="setUp" finished-at="2025-07-18T08:03:56 IST" duration-ms="1784" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testViewPortfolioSummary()[pri:0, instance:tests.InvestmentsTest@38d8f54a]" started-at="2025-07-18T08:03:56 IST" name="testViewPortfolioSummary" description="TC018: View portfolio summary" finished-at="2025-07-18T08:04:00 IST" duration-ms="3568" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testViewPortfolioSummary -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.InvestmentsTest@38d8f54a]" started-at="2025-07-18T08:04:00 IST" name="tearDown" finished-at="2025-07-18T08:04:01 IST" duration-ms="537" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.InvestmentsTest -->
+      <class name="tests.SanityTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.SanityTest@55b699ef]" started-at="2025-07-18T08:05:00 IST" name="setUp" finished-at="2025-07-18T08:05:02 IST" duration-ms="1866" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="sanityCheck()[pri:0, instance:tests.SanityTest@55b699ef]" started-at="2025-07-18T08:05:02 IST" name="sanityCheck" description="TC025: Basic application sanity check" finished-at="2025-07-18T08:05:03 IST" duration-ms="1131" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- sanityCheck -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.SanityTest@55b699ef]" started-at="2025-07-18T08:05:03 IST" name="tearDown" finished-at="2025-07-18T08:05:04 IST" duration-ms="655" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.SanityTest -->
+      <class name="tests.DeleteExpenseTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.DeleteExpenseTest@409bf450]" started-at="2025-07-18T08:03:07 IST" name="setUp" finished-at="2025-07-18T08:03:09 IST" duration-ms="1872" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testDeleteExpense()[pri:0, instance:tests.DeleteExpenseTest@409bf450]" started-at="2025-07-18T08:03:09 IST" name="testDeleteExpense" description="TC010: Delete expense" finished-at="2025-07-18T08:03:15 IST" duration-ms="5846" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDeleteExpense -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.DeleteExpenseTest@409bf450]" started-at="2025-07-18T08:03:15 IST" name="tearDown" finished-at="2025-07-18T08:03:16 IST" duration-ms="481" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.DeleteExpenseTest -->
+      <class name="tests.AddExpenseTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.AddExpenseTest@f6efaab]" started-at="2025-07-18T08:01:43 IST" name="setUp" finished-at="2025-07-18T08:01:46 IST" duration-ms="2849" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testAddInvalidExpense()[pri:0, instance:tests.AddExpenseTest@f6efaab]" started-at="2025-07-18T08:01:46 IST" name="testAddInvalidExpense" description="TC009: Add invalid expense (empty fields)" finished-at="2025-07-18T08:01:51 IST" duration-ms="5027" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[🔷 STARTING TEST: testAddInvalidExpense]]>
+            </line>
+            <line>
+              <![CDATA[Navigated to login page]]>
+            </line>
+            <line>
+              <![CDATA[Entered email]]>
+            </line>
+            <line>
+              <![CDATA[Entered password]]>
+            </line>
+            <line>
+              <![CDATA[Clicked login button]]>
+            </line>
+            <line>
+              <![CDATA[Navigated to Expenses page]]>
+            </line>
+            <line>
+              <![CDATA[Clicked Add Expense button]]>
+            </line>
+            <line>
+              <![CDATA[Waited for Add Expense modal]]>
+            </line>
+            <line>
+              <![CDATA[Clicked Save Expense button with empty fields]]>
+            </line>
+            <line>
+              <![CDATA[Assertion passed: Stayed on page after invalid submission]]>
+            </line>
+            <line>
+              <![CDATA[🔶 FINISHED TEST: testAddInvalidExpense]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- testAddInvalidExpense -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.AddExpenseTest@f6efaab]" started-at="2025-07-18T08:01:51 IST" name="tearDown" finished-at="2025-07-18T08:01:52 IST" duration-ms="520" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.AddExpenseTest@f6efaab]" started-at="2025-07-18T08:01:52 IST" name="setUp" finished-at="2025-07-18T08:01:54 IST" duration-ms="2184" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testAddNewExpense()[pri:0, instance:tests.AddExpenseTest@f6efaab]" started-at="2025-07-18T08:01:54 IST" name="testAddNewExpense" description="TC008: Add new expense" finished-at="2025-07-18T08:02:07 IST" duration-ms="12661" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[🔷 STARTING TEST: testAddNewExpense]]>
+            </line>
+            <line>
+              <![CDATA[Navigated to login page]]>
+            </line>
+            <line>
+              <![CDATA[Entered email]]>
+            </line>
+            <line>
+              <![CDATA[Entered password]]>
+            </line>
+            <line>
+              <![CDATA[Clicked login button]]>
+            </line>
+            <line>
+              <![CDATA[Navigated to Expenses page]]>
+            </line>
+            <line>
+              <![CDATA[Clicked Add Expense button]]>
+            </line>
+            <line>
+              <![CDATA[Assertion passed: Expenses header displayed]]>
+            </line>
+            <line>
+              <![CDATA[Closed Add Expense modal if open]]>
+            </line>
+            <line>
+              <![CDATA[Clicked Add Expense button again]]>
+            </line>
+            <line>
+              <![CDATA[Waited for Add Expense modal]]>
+            </line>
+            <line>
+              <![CDATA[Entered expense details]]>
+            </line>
+            <line>
+              <![CDATA[Clicked Save Expense button]]>
+            </line>
+            <line>
+              <![CDATA[Fetched last expense description and amount]]>
+            </line>
+            <line>
+              <![CDATA[Assertion passed: Expense description and amount match]]>
+            </line>
+            <line>
+              <![CDATA[🔶 FINISHED TEST: testAddNewExpense]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- testAddNewExpense -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.AddExpenseTest@f6efaab]" started-at="2025-07-18T08:02:07 IST" name="tearDown" finished-at="2025-07-18T08:02:07 IST" duration-ms="818" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.AddExpenseTest -->
+      <class name="tests.RegistrationTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.RegistrationTest@2a3b5b47]" started-at="2025-07-18T08:04:18 IST" name="setUp" finished-at="2025-07-18T08:04:20 IST" duration-ms="1888" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testRegistrationWithInvalidData()[pri:0, instance:tests.RegistrationTest@2a3b5b47]" started-at="2025-07-18T08:04:20 IST" name="testRegistrationWithInvalidData" description="TC024: Registration with invalid data" finished-at="2025-07-18T08:04:43 IST" duration-ms="23081" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testRegistrationWithInvalidData -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.RegistrationTest@2a3b5b47]" started-at="2025-07-18T08:04:43 IST" name="tearDown" finished-at="2025-07-18T08:04:44 IST" duration-ms="715" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.RegistrationTest@2a3b5b47]" started-at="2025-07-18T08:04:44 IST" name="setUp" finished-at="2025-07-18T08:04:46 IST" duration-ms="1971" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testValidRegistration()[pri:0, instance:tests.RegistrationTest@2a3b5b47]" started-at="2025-07-18T08:04:46 IST" name="testValidRegistration" description="TC004: Valid registration" finished-at="2025-07-18T08:05:00 IST" duration-ms="14056" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidRegistration -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.RegistrationTest@2a3b5b47]" started-at="2025-07-18T08:05:00 IST" name="tearDown" finished-at="2025-07-18T08:05:00 IST" duration-ms="547" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.RegistrationTest -->
+      <class name="tests.LogoutTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.LogoutTest@49e53c76]" started-at="2025-07-18T08:04:01 IST" name="setUp" finished-at="2025-07-18T08:04:04 IST" duration-ms="3191" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLogout()[pri:0, instance:tests.LogoutTest@49e53c76]" started-at="2025-07-18T08:04:04 IST" name="testLogout" description="TC005: Logout button test" finished-at="2025-07-18T08:04:06 IST" duration-ms="2666" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLogout -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LogoutTest@49e53c76]" started-at="2025-07-18T08:04:06 IST" name="tearDown" finished-at="2025-07-18T08:04:07 IST" duration-ms="554" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.LogoutTest -->
+      <class name="tests.BudgetValidationTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.BudgetValidationTest@3349e9bb]" started-at="2025-07-18T08:02:49 IST" name="setUp" finished-at="2025-07-18T08:02:51 IST" duration-ms="1899" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testAddInvalidBudget()[pri:0, instance:tests.BudgetValidationTest@3349e9bb]" started-at="2025-07-18T08:02:51 IST" name="testAddInvalidBudget" description="TC012: Add invalid budget (empty fields)" finished-at="2025-07-18T08:02:57 IST" duration-ms="5432" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAddInvalidBudget -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.BudgetValidationTest@3349e9bb]" started-at="2025-07-18T08:02:57 IST" name="tearDown" finished-at="2025-07-18T08:02:57 IST" duration-ms="395" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.BudgetValidationTest@3349e9bb]" started-at="2025-07-18T08:02:57 IST" name="setUp" finished-at="2025-07-18T08:02:59 IST" duration-ms="1985" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testAddNewBudget()[pri:0, instance:tests.BudgetValidationTest@3349e9bb]" started-at="2025-07-18T08:02:59 IST" name="testAddNewBudget" description="TC011: Add new budget" finished-at="2025-07-18T08:03:07 IST" duration-ms="8063" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAddNewBudget -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.BudgetValidationTest@3349e9bb]" started-at="2025-07-18T08:03:07 IST" name="tearDown" finished-at="2025-07-18T08:03:07 IST" duration-ms="417" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.BudgetValidationTest -->
+      <class name="tests.DashboardTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.DashboardTest@74f0ea28]" started-at="2025-07-18T08:01:29 IST" name="setUp" finished-at="2025-07-18T08:01:33 IST" duration-ms="3665" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testAccessDashboardAfterLogin()[pri:0, instance:tests.DashboardTest@74f0ea28]" started-at="2025-07-18T08:01:33 IST" name="testAccessDashboardAfterLogin" description="TC006: Access dashboard after login" finished-at="2025-07-18T08:01:36 IST" duration-ms="3132" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[🔷 STARTING TEST: testAccessDashboardAfterLogin]]>
+            </line>
+            <line>
+              <![CDATA[Entered email]]>
+            </line>
+            <line>
+              <![CDATA[Entered password]]>
+            </line>
+            <line>
+              <![CDATA[Clicked login button]]>
+            </line>
+            <line>
+              <![CDATA[Assertion passed: Dashboard header displayed]]>
+            </line>
+            <line>
+              <![CDATA[🔶 FINISHED TEST: testAccessDashboardAfterLogin]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- testAccessDashboardAfterLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.DashboardTest@74f0ea28]" started-at="2025-07-18T08:01:36 IST" name="tearDown" finished-at="2025-07-18T08:01:37 IST" duration-ms="848" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.DashboardTest@74f0ea28]" started-at="2025-07-18T08:01:37 IST" name="setUp" finished-at="2025-07-18T08:01:40 IST" duration-ms="3210" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testVerifyDashboardWidgetsLoaded()[pri:0, instance:tests.DashboardTest@74f0ea28]" started-at="2025-07-18T08:01:40 IST" name="testVerifyDashboardWidgetsLoaded" description="TC007: Verify dashboard widgets loaded" finished-at="2025-07-18T08:01:43 IST" duration-ms="2744" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[🔷 STARTING TEST: testVerifyDashboardWidgetsLoaded]]>
+            </line>
+            <line>
+              <![CDATA[Entered email]]>
+            </line>
+            <line>
+              <![CDATA[Entered password]]>
+            </line>
+            <line>
+              <![CDATA[Clicked login button]]>
+            </line>
+            <line>
+              <![CDATA[Assertion passed: Dashboard loaded after login]]>
+            </line>
+            <line>
+              <![CDATA[Assertion passed: Dashboard contains navigation links]]>
+            </line>
+            <line>
+              <![CDATA[🔶 FINISHED TEST: testVerifyDashboardWidgetsLoaded]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- testVerifyDashboardWidgetsLoaded -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.DashboardTest@74f0ea28]" started-at="2025-07-18T08:01:43 IST" name="tearDown" finished-at="2025-07-18T08:01:43 IST" duration-ms="502" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.DashboardTest -->
+      <class name="tests.NavigationTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.NavigationTest@351d00c0]" started-at="2025-07-18T08:04:07 IST" name="setUp" finished-at="2025-07-18T08:04:09 IST" duration-ms="2495" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="test404PageNotFound()[pri:0, instance:tests.NavigationTest@351d00c0]" started-at="2025-07-18T08:04:09 IST" name="test404PageNotFound" description="TC020: 404 page not found" finished-at="2025-07-18T08:04:10 IST" duration-ms="110" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test404PageNotFound -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.NavigationTest@351d00c0]" started-at="2025-07-18T08:04:10 IST" name="tearDown" finished-at="2025-07-18T08:04:10 IST" duration-ms="412" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.NavigationTest@351d00c0]" started-at="2025-07-18T08:04:10 IST" name="setUp" finished-at="2025-07-18T08:04:12 IST" duration-ms="1706" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testNavigationBarLinks()[pri:0, instance:tests.NavigationTest@351d00c0]" started-at="2025-07-18T08:04:12 IST" name="testNavigationBarLinks" description="TC019: Navigation bar links to all sections" finished-at="2025-07-18T08:04:17 IST" duration-ms="5540" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testNavigationBarLinks -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.NavigationTest@351d00c0]" started-at="2025-07-18T08:04:17 IST" name="tearDown" finished-at="2025-07-18T08:04:18 IST" duration-ms="730" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.NavigationTest -->
+      <class name="tests.BillsTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.BillsTest@3c19aaa5]" started-at="2025-07-18T08:02:07 IST" name="setUp" finished-at="2025-07-18T08:02:11 IST" duration-ms="3195" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testAddBillWithInvalidData()[pri:0, instance:tests.BillsTest@3c19aaa5]" started-at="2025-07-18T08:02:11 IST" name="testAddBillWithInvalidData" description="TC021: Add bill with invalid data" finished-at="2025-07-18T08:02:37 IST" duration-ms="26210" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAddBillWithInvalidData -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.BillsTest@3c19aaa5]" started-at="2025-07-18T08:02:37 IST" name="tearDown" finished-at="2025-07-18T08:02:38 IST" duration-ms="855" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.BillsTest@3c19aaa5]" started-at="2025-07-18T08:02:38 IST" name="setUp" finished-at="2025-07-18T08:02:41 IST" duration-ms="3657" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testAddNewBill()[pri:0, instance:tests.BillsTest@3c19aaa5]" started-at="2025-07-18T08:02:41 IST" name="testAddNewBill" description="TC014: Add new bill" finished-at="2025-07-18T08:02:48 IST" duration-ms="7153" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAddNewBill -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.BillsTest@3c19aaa5]" started-at="2025-07-18T08:02:48 IST" name="tearDown" finished-at="2025-07-18T08:02:49 IST" duration-ms="793" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.BillsTest -->
+    </test> <!-- All Tests -->
+  </suite> <!-- Finance Portal Suite -->
+</testng-results>

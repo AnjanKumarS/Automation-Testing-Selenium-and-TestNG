@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="Finance Portal Suite" verbose="1" parallel="false">
+    <test name="All Tests">
+        <classes>
+            <class name="tests.LoginTest"/>
+            <class name="tests.DashboardTest"/>
+            <class name="tests.AddExpenseTest"/>
+            <class name="tests.BillsTest"/>
+            <class name="tests.BudgetValidationTest"/>
+            <class name="tests.DeleteExpenseTest"/>
+            <class name="tests.InvestmentsTest"/>
+            <class name="tests.LogoutTest"/>
+            <class name="tests.NavigationTest"/>
+            <class name="tests.RegistrationTest"/>
+            <class name="tests.SanityTest"/>
+        </classes>
+    </test>
+</suite>
+
+
